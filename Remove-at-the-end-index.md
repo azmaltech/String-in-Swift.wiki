@@ -1,6 +1,6 @@
 // remove at the end index
 
-      let myString = "there are too much good person in singerpore ###"
+      let myString = "there are too much good person in Malaysia ###"
       let endIndex = myString.index((myString.endIndex), offsetBy: -3)
 
 
