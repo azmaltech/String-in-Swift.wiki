@@ -6,5 +6,5 @@
 
     if let substring3 = rangeIndex.map((myString.substring(to:))) {
    
-    print(substring3)
+    print(substring3)  // there are. it is. there are too much good person in Malaysia
     }
