@@ -7,4 +7,4 @@
     if let substring3 = rangeIndex.map((myString.substring(to:))) {
    
     print(substring3)
-   }
+    }
